@@ -3,11 +3,10 @@
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![BERT](https://img.shields.io/badge/Model-BERT-6B4FBB?style=flat-square)
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vj6448403-arch/fake-email-detection/blob/main/fake-news-detection-bert.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vj6448403-arch/fake-news-detection-bert/blob/main/fake-news-detection-bert.ipynb)
 
 Detects fake news articles using a **BERT-based deep learning classifier** built with TensorFlow.
 
-> **Note:** Although the repository is named `fake-email-detection`, the notebook inside implements **fake news** detection with BERT.
 
 ## Approach
 
